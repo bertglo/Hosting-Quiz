@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hosting Matchmaker Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Find the Right Web Hosting</h1>
+  </header>
+
+  <!-- Intro -->
+  <section id="intro">
+    <p>Not sure which web hosting to choose? Answer a few quick questions and we’ll point you in the right direction. No sign-up required.</p>
+    <button id="start-btn">Start Quiz</button>
+  </section>
+
+  <!-- Quiz Container -->
+  <section id="quiz-container" class="hidden">
+    <div id="progress">Question 1 of 6</div>
+    <div id="question-text"></div>
+    <div id="answer-buttons"></div>
+    <div class="quiz-navigation">
+      <button id="back-btn" class="hidden">Back</button>
+      <button id="next-btn" class="hidden">Next</button>
+    </div>
+  </section>
+
+  <!-- Results -->
+  <section id="results-container" class="hidden">
+    <h2>Your Hosting Recommendation</h2>
+    <p id="hosting-type"></p>
+    <p id="hosting-explanation"></p>
+    <p id="hosting-providers"></p>
+    <p id="hosting-tips"></p>
+  </section>
+
+  <!-- Tips Section -->
+  <section id="tips">
+    <h3>Tips for Beginners</h3>
+    <ul>
+      <li>Check customer support availability</li>
+      <li>Compare prices including renewals</li>
+      <li>Ensure SSL is included</li>
+      <li>Plan for growth</li>
+    </ul>
+  </section>
+
+  <!-- Footer + Ad -->
+  <footer>
+    <p>This tool provides general guidance based on your answers. Hosting needs vary.</p>
+    <div id="ad-banner">[Ad Placeholder]</div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
