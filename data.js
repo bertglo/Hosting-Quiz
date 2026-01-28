@@ -41,8 +41,8 @@ const explanations = {
 
 // Example providers
 const providers = {
-  "Shared Hosting": ["HostA", "HostB", "HostC"],
-  "Managed WordPress Hosting": ["HostD", "HostE"],
-  "VPS / Cloud Hosting": ["HostF", "HostG"]
+  "Shared Hosting": ["EZHostCloud ", "BlueHost", "HostC"],
+  "Managed WordPress Hosting": ["EZHostCloud", "Hostinger"],
+  "VPS / Cloud Hosting": ["EZHostCloud", "Contabo"]
 };
 
